@@ -7,4 +7,5 @@ Flex sensors are strips embedded with polymer ink that contains conductive parti
 Piezoelectric Speaker
 
 
+
 ![](http://forums.parallax.com/attachment.php?attachmentid=63094)
