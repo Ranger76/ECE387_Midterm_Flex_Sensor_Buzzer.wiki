@@ -1,3 +1,3 @@
 Conclusion
 
-So far, I have successfully integrated the flex sensors to register user input and generate audio responses according to the user input. I am planning on using the "glove" module to control a quad-copter for my group project and some sort of peripheral that have yet to be determined for my final project.
+So far, I have successfully integrated the flex sensors to register user input and generate audio responses according to the user input. I am planning on using the "glove" module to control a quad-copter via Bluetooth for my group project and some sort of peripheral that have yet to be determined for my final project.
