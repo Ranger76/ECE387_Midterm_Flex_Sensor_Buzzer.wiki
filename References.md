@@ -15,3 +15,7 @@ https://forums.parallax.com/discussion/115409/playing-sheet-music-with-the-piezo
 Mark Hughes. All About Circuits. (06/29/2016). How Piezoelectric Speakers Work.
 
 https://www.allaboutcircuits.com/technical-articles/how-piezoelectric-speakers-work/
+
+Tony DiCola. Adafruit. (01/08/2018). Using Piezo Buzzers with CircuitPython & Arduino.
+
+https://learn.adafruit.com/using-piezo-buzzers-with-circuitpython-arduino/hardware
