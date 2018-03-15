@@ -6,6 +6,6 @@ Flex sensors are strips embedded with polymer ink that contains conductive parti
 
 Piezoelectric Speaker
 
-
+The piezoelectric speakers utilizes piezoelectric material that elastically deform (temporary shape change) in the presence of an electric field. As the material flexes, it strikes the surrounding air particles and thus propagates sound through this means. The electric field can be turned on or off in various patterns to generate various tones through the piezoelectric speakers.
 
 ![](http://forums.parallax.com/attachment.php?attachmentid=63094)
