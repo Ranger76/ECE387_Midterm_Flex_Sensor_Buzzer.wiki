@@ -1,6 +1,6 @@
 Circuit Schematic
 
-Essentially, the design of the system is use the Arduino input pins to read the voltage across the flex sensor as the flex sensor is bend to various angles. The value read will then be used to determine and return appropriate audio response by sending PWM signals to the assigned output pin.
+Essentially, the design of the system is use the Arduino input pins to read the voltage across the flex sensor as the flex sensor is bent to various angles. The value read will then be used to determine and return appropriate audio response by sending PWM signals to the assigned output pin.
 
 The flex sensor is connected in series to a resistor with the Arduino on board 5V power supply connected at the resistor far end and the Arduino on board ground at the flex sensor far end. The voltage difference across the flex sensor was then measured by connecting the shared node between each of the flex sensor and resistor pair to the Arduino input pins (A0 and A1). The buzzer's high node is connected to the assigned output signal pin (3) and the buzzer's low node to the Arduino ground. This allows for easy mapping of audio response to any given combination of user inputs through the flex sensors. The following is the circuit schematic and the actual system used to register user input by flexing the flex sensor and generate audio responses according to the user input.
 
